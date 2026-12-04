@@ -10,7 +10,7 @@ import threading
 from endcord import formatter, peripherals, terminal_utils, tui, utils
 
 EXT_NAME = "Image Kitty"
-EXT_VERSION = "0.1.0"
+EXT_VERSION = "0.2.0"
 EXT_ENDCORD_VERSION = "1.6.0"
 EXT_DESCRIPTION = "An extension that adds drawing discord emoji, profile pictures and inline images using kitty protocol"
 EXT_SOURCE = "https://github.com/sparklost/endcord-image-kitty"
